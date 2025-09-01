@@ -1,0 +1,31 @@
+58.95, 49.702, 100
+57.335, 48.522, 100
+55.72, 47.342, 100
+54.105, 46.163, 98.133
+52.49, 44.983, 95.509
+50.875, 43.804, 92.812
+49.26, 42.624, 90.034
+47.645, 41.444, 87.167
+46.03, 40.265, 84.202
+44.415, 39.085, 81.13
+42.8, 37.905, 77.936
+41.185, 36.726, 74.606
+39.569, 35.546, 71.12
+37.954, 34.366, 67.454
+36.339, 33.187, 63.577
+34.724, 32.007, 59.448
+33.109, 30.828, 55.01
+31.494, 29.648, 50.18
+29.879, 28.468, 44.834
+28.264, 27.289, 38.756
+26.649, 26.109, 31.529
+25.034, 24.929, 22.047
+23.489, 23.801, 0
+23.489, 23.801, 0
+7.338, 12.004, 0
+endData
+127
+100
+200
+58.95, 49.702, 41.219, 36.751, 41.219, 36.751, 23.489, 23.801
+#PATH.JERRYIO-DATA {"appVersion":"0.8.3","format":"LemLib v0.5","gc":{"robotWidth":12,"robotHeight":12,"robotIsHolonomic":false,"showRobot":false,"uol":2.54,"pointDensity":2,"controlMagnetDistance":1.968503937007874,"fieldImage":{"displayName":"V5RC 2025 - High Stakes","signature":"V5RC 2025 - High Stakes","origin":{"__type":"built-in"}},"coordinateSystem":"VEX Gaming Positioning System"},"paths":[{"segments":[{"controls":[{"uid":"OYw1EmLSIc","x":58.95034435962761,"y":49.7017010400874,"lock":false,"visible":true,"heading":0,"__type":"end-point"},{"uid":"2xx5cQ6qaP","x":23.48850500649082,"y":23.800651708629626,"lock":false,"visible":true,"heading":0,"__type":"end-point"}],"speedProfiles":[],"lookaheadKeyframes":[],"uid":"cXubcTjDvY"}],"pc":{"speedLimit":{"minLimit":{"value":0,"label":"0"},"maxLimit":{"value":127,"label":"127"},"step":1,"from":20,"to":100},"bentRateApplicableRange":{"minLimit":{"value":0,"label":"0"},"maxLimit":{"value":1,"label":"1"},"step":0.001,"from":0,"to":0.1},"maxDecelerationRate":127},"name":"Path","uid":"UbNAyOqCBa","lock":false,"visible":true}]}
